@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Order Successful</title>
+        <link rel="stylesheet" href="CSS/orderSuccessfulStyle.css"/>
+        <link rel="stylesheet" href="CSS/headerFooter.css"/>
+      </head>
+
+      <body>
+
+        <script src="JavaScript/toggleMenu.js"></script>
+
+        <header>
+          <div class="headerContainer">
+            <div class="logo">
+                <img src="Image/Logo UTHM.png" alt="UTHM logo"/>
+            </div>
+    
+            <div class="topRightButtons">
+                <a href="Home Page.html" class="homeButton">
+                    <img src="Image/Home Icon.png" alt="Home Icon" class="icon">
+                    Home 
+                </a>
+    
+                <button class="menuButton" onclick="toggleMenu('menuNavbar')">
+                    <img src="Image/Menu Icon.png" alt="Menu Icon" class="icon">
+                    Menu
+                </button>
+                
+                <a href="profile.html" class="profileImage">
+                    <img src="Image/Profile.png" alt="Profile" class="profile">
+                </a>
+            </div>
+        </div>
+    </header>
+    
+    <nav id="menuNavbar" class="menuNav hidden">
+        <div class="menuBarHeader">
+            <h3>Explore Services</h3>
+        </div>
+        
+        <div class="menuBarList">
+            <ul>
+                <li><a href="bookFacilities.html">Book Facilities</a></li>
+                <li><a href="browseFacilities.html">Browse Facilities</a></li>
+                <li><a href="browseDrinks.html">Browse Drinks</a></li>
+                <li><a href="bookEquipment.html">Booking Equipment</a></li>
+            </ul>
+        </div>
+        
+        <div class="logOutContainer">
+            <a href="logOutSuccessful.html" class="logOut">
+                <img src="Image/Log Out.png" alt="Log Out" class="logOut">
+                Log out 
+            </a>
+        </div>
+    </nav>
+
+        <div class="content">
+
+            <img src="Image/STARS.png" alt="STARS Logo">
+            <main>
+            <div class="order-successful-box">
+                
+                <div class="check-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-check-circle-fill" viewBox="0 0 16 16">
+                        <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+                    </svg>
+                </div>
+                <h2>Order Successful</h2>
+                <p>Please pay at counter.</p>
+                <button class="back-btn" onclick="location.href='Home Page.html'">Back</button>
+            </div>
+            </main>
+        </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Our Location:</h4>
+                <p>University Sports Centre,<br> Universiti Tun Hussein Onn Malaysia,<br>
+                86400, Parit Raja, Batu Pahat, Johor, Malaysia.</p>
+                <div class="social-icons">
+                    <a href="https://chat.whatsapp.com/GNUqjn0r7PcE5KvxLDhtrh"><img src="Image/WhatsApp.png" width="100" height="100" alt="WhatsApp"></a>
+                <a href="https://www.tiktok.com/@psku_uthm?_t=8ru1jWlNVhg&_r=1"><img src="Image/TikTok.png" alt="TikTok"></a>
+                <a href="https://www.instagram.com/psku_uthm/"><img src="Image/Instagram.png" alt="Instagram"></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Directory:</h4>
+                <p>User Guide<br>Peraturan Pengguna</p>
+                <h4>Contact us:</h4>
+                <p>Tel: 07-4537449<br>Fax: 07-4536581<br>Facilities: 07-4537668</p>
+            </div>
+            <div class="footer-section">
+                <h4>Business Hours:</h4>
+                <p>Weekdays Sun-Wed:<br>8:30 AM to 12:30 PM, 2:30 PM to 4:30 PM<br><br>Thu:<br>8:30 AM to 12:30 PM, 2:30 PM to 3:30 PM<br><br>Weekend Fri & Sat: Closed</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            Copyright © stars 2024 Official Website for University Sports Centre. All Rights Reserved. This website is best viewed using Internet Explorer and Mozilla Firefox.
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Home</title>
+    <link rel="stylesheet" href="CSS/bookingfacilities.css"/>
+  </head>
+  <body>
+    <script src="JavaScript/toggleMenu.js"></script>
+    <header>
+      <header class="headerContainer">
+        <div class="logo">
+            <img src="Image/Logo UTHM.png" alt="UTHM logo"/>
+        </div>
+
+        <div class="topRightButtons">
+          <a href="Home Page.html" class="homeButton">
+            <img src="Image/Home Icon.png" alt="Home Icon" class="icon">
+            Home 
+        </a>
+        
+
+            <button class="menuButton" onclick="toggleMenu('menuNavbar')">
+                <img src="Image/Menu Icon.png" alt="Menu Icon" class="icon">
+                Menu
+            </button>
+            
+            <a href="profile.html" class="profileImage">
+                <img src="Image/Profile.png" alt="Profile" class="profile">
+            </a>
+        </div>
+    </div>
+</header>
+
+<nav id="menuNavbar" class="menuNav hidden">
+    <div class="menuBarHeader">
+        <h3>Explore Services</h3>
+    </div>
+    
+    <div class="menuBarList">
+        <ul>
+            <li><a href="bookFacilities.html">Book Facilities</a></li>
+            <li><a href="browseFacilities.html">Browse Facilities</a></li>
+            <li><a href="browseDrinks.html">Browse Drinks</a></li>
+            <li><a href="bookEquipment.html">Booking Equipment</a></li>
+        </ul>
+    </div>
+    
+    <div class="logOutContainer">
+        <a href="logOutSuccessful.html" class="logOut">
+            <img src="Image/Log Out.png" alt="Log Out" class="logOut">
+        </a>
+    </div>
+</nav>    
+
+
+
+
+
+<main>
+<body>
+  <div class="form-container">
+    <div class="logo">
+        <div class="stars-logo"></div>
+        <img src="Image\STARS.png" alt="STARS Logo" class="stars-logo">
+    </div>
+    <h2 class="subtitle">Booking Facility</h2>
+    <div class="form-group">
+      <select>
+        <option value="" disabled selected>Choose your games</option>
+        <option>Badminton</option>
+        <option>Handball</option>
+        <option>Netball</option>
+        <option>Basketball</option>
+        <option>Football</option>
+        <option>Volleyball</option>
+        <option>Futsal</option>
+        <option>Hockey</option>
+        <option>Ping Pong</option>
+        <option>Universiti Programs</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <span class="step-number">1</span>
+      <label>Select a date</label>
+      <a href="#" class="availability-link">View Live Availability</a>
+      <input type="date">
+    </div>
+
+    <div class="form-group">
+      <span class="step-number">2</span>
+      <label>Select a start time and duration</label>
+      <div class="time-group">
+        <input type="time">
+        <select>
+          <option>1 hour</option>
+          <option>2 hours</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <span class="step-number">3</span>
+      <label>Select court</label>
+      <select>
+        <option value="" disabled selected>Choose your court</option>
+        <option>Court 1</option>
+    <option>Court 2</option>
+    <option>Court 3</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <span class="step-number">4</span>
+      <label>Number of player(s)</label>
+      <input type="number"min="1">
+    </div>
+
+    <div class="form-group">
+      <span class="step-number">5</span>
+      <label>No applicant's phone</label>
+      <input type="tel" id="telephone" name="telephone" placeholder="01X-XXXXXXXX" oninput="fixPhoneNumber(this)" required>
+      <script src="bookingfacilities(tel).js"></script>
+    </div>
+
+    <div class="button-group">
+      <button class="btn btn-back" onclick="window.location.href='Home Page.html'">Back</button>
+      <button class="btn btn-next" onclick="window.location.href='BookingDetails.html'">Next</button>    
+    </div>
+  </div>
+</body>
+</main>
+
+
+
+
+
+<footer>
+    <div class="footerContainer">
+        <div class="footerColumn">
+            <h3>Our Location</h3>
+            <p>University Sports Center,<br>
+               Universiti Tun Hussien Onn Malaysia,<br>
+               86400, Parit Raja, Batu Pahat, Johor, Malaysia.</p>
+
+            <div class="socialIcons">
+              <a href="https://chat.whatsapp.com/GNUqjn0r7PcE5KvxLDhtrh"><img src="Image/WhatsApp.png" width="100" height="100" alt="WhatsApp"></a>
+              <a href="https://www.tiktok.com/@psku_uthm?_t=8ru1jWlNVhg&_r=1"><img src="Image/TikTok.png" alt="TikTok"></a>
+              <a href="https://www.instagram.com/psku_uthm/"><img src="Image/Instagram.png" alt="Instagram"></a>
+            </div>
+        </div>
+
+        <div class="footerColumn">
+            <h3>Directory</h3>
+            <p>User Guide<br>
+               Peraturan pengguna</p>
+            
+            <h3>Contact Us</h3>
+            <p>Tel: 07-4537449<br>
+                Fax: 07-4536581<br>
+                Facilities: 07-4537668</p>
+        </div>
+
+        <div class="footerColumn">
+            <h3>Business Hours</h3>
+            <p>Sun-Wed:<br>
+                8.30 am to 12.30 pm<br> 
+                2.30 pm to 4.30 pm<br><br>
+                Thu:<br>
+                8.30 am to 12.30 pm<br> 
+                2.30 pm to 3.30 pm<br><br>
+                Weekend Fri & Sat: Closed</p>
+        </div>
+    </div>
+
+    <div class="footerBottom">
+        <p>Copyright © stars 2024 Official Website for University Sports Centre. All Rights Reserved. This website is best viewed using Internet Explorer and Mozilla Firefox.</p>
+    </div>
+    </footer>
+
+    <script src="js/toggleMenu.js"></script>
+  </body>
+</html>

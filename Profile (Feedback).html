@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Home</title>
+    <link rel="stylesheet" href="CSS/profileFeedback.css"/>
+  </head>
+  <body>
+    <script src="JavaScript/toggleMenu.js"></script>
+    <header>
+      <header class="headerContainer">
+        <div class="logo">
+            <img src="Image/Logo UTHM.png" alt="UTHM logo"/>
+        </div>
+
+        <div class="topRightButtons">
+          <a href="Home Page.html" class="homeButton">
+            <img src="Image/Home Icon.png" alt="Home Icon" class="icon">
+            Home 
+        </a>
+        
+
+            <button class="menuButton" onclick="toggleMenu('menuNavbar')">
+                <img src="Image/Menu Icon.png" alt="Menu Icon" class="icon">
+                Menu
+            </button>
+            
+            <a href="profile.html" class="profileImage">
+                <img src="Image/Profile.png" alt="Profile" class="profile">
+            </a>
+        </div>
+    </div>
+</header>
+
+<div class="container">
+    <div class="sidebar">
+        <div class="logo"><img src="Image/STARS.png" alt="STARS Logo"></div>
+        <img src="Image/Profile.png" alt="Profile" class="profile">
+        <div class="profile-text">AI123456</div>
+        <a href="Profile (Feedback).html" class="sidebar-button"><img src="Image/Feedback.png" alt="Feedback"> Feedback</a>
+            <a href="Profile (Reservation List).html" class="sidebar-button"><img src="Image/Reservation List.png" alt="Reservation List"> Reservation List</a>
+            <a href="Profile (Live Chatbox).html" class="sidebar-button"><img src="Image/Live Chatbox.png" alt="Live Chatbox"> Live Chatbox</a>
+            <a href="Profile (Help Manual).html" class="sidebar-button"><img src="Image/Help Manual.png" alt="Help Manual"> Help Manual</a>
+            <a href="Profile (Rules of Use).html" class="sidebar-button"><img src="Image/Rules of Use.png" alt="Rules of Use"> Rules of Use</a>
+    </div>
+
+<nav id="menuNavbar" class="menuNav hidden">
+    <div class="menuBarHeader">
+        <h3>Explore Services</h3>
+    </div>
+    
+    <div class="menuBarList">
+        <ul>
+            <li><a href="bookFacilities.html">Book Facilities</a></li>
+            <li><a href="browseFacilities.html">Browse Facilities</a></li>
+            <li><a href="browseDrinks.html">Browse Drinks</a></li>
+            <li><a href="bookEquipment.html">Booking Equipment</a></li>
+        </ul>
+    </div>
+    
+    <div class="logOutContainer">
+        <a href="logOutSuccessful.html" class="logOut">
+            <img src="Image/Log Out.png" alt="Log Out" class="logOut">
+        </a>
+    </div>
+</nav>    
+
+
+<main>
+        <form class="feedback-form">
+            <h1>Feedback</h1>
+            
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+    
+            <div class="form-group">
+                <label for="court">Which court did you book?</label>
+                <select id="court" required>
+                    <option value="" disabled selected>Select a court</option>
+                    <option value="badminton">Badminton</option>
+                    <option value="handball">Handball</option>
+                    <option value="netball">Netball</option>
+                    <option value="basketball">Basketball</option>
+                    <option value="football">Football</option>
+                    <option value="volleyball">Volleyball</option>
+                    <option value="futsal">Futsal</option>
+                    <option value="hockey">Hockey</option>
+                    <option value="ping Pong">Ping Pong</option>
+                </select>
+            </div>
+    
+            <div class="form-group">
+                <label for="date">When did you use our service?</label>
+                <input type="date" id="date" required>
+            </div>
+    
+            <div class="form-group">
+                <label for="rating">Rating</label>
+                <select id="rating" required>
+                    <option value="" disabled selected>Select rating</option>
+                    <option value="5">5 - Excellent</option>
+                    <option value="4">4 - Good</option>
+                    <option value="3">3 - Average</option>
+                    <option value="2">2 - Poor</option>
+                    <option value="1">1 - Very Poor</option>
+                </select>
+            </div>
+    
+            <div class="form-group">
+                <label for="comment">Comment</label>
+                <textarea id="comment" placeholder="Write your feedback description here"></textarea>
+            </div>
+    
+            <div class="button-group">
+                <button type="button" id="backModal" class="back-btn" onclick="window.location.href='Profile.html'">Back</button>
+                <button type="button" id="submitFeedback" class="submitFeedbackbutton">Submit</button>
+            </div>
+        </form>
+    
+        <div class="modal" id="submitModal">
+            <div class="modal-content">
+                <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="red" class="bi bi-exclamation-circle-fill" viewBox="0 0 16 16">
+                    <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8 4a.905.905 0 0 0-.9.995l.35 3.507a.552.552 0 0 0 1.1 0l.35-3.507A.905.905 0 0 0 8 4m.002 6a1 1 0 1 0 0 2 1 1 0 0 0 0-2"/>
+                </svg>
+                <h2>Are you sure you want to submit the feedback?</h2>
+                <div class="button-container">
+                    <button type="button" id="noButton" class="no-btn">No</button>
+                    <button type="button" id="yesButton" class="yes-btn">Yes</button>
+                </div>
+            </div>
+        </div>
+        <script src="JavaScript/profileFeedback.js"></script>
+</main>
+</div>
+
+
+
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Our Location:</h4>
+                <p>University Sports Centre,<br> Universiti Tun Hussein Onn Malaysia,<br>
+                86400, Parit Raja, Batu Pahat, Johor, Malaysia.</p>
+                <div class="social-icons">
+                    <a href="https://chat.whatsapp.com/GNUqjn0r7PcE5KvxLDhtrh"><img src="Image/WhatsApp.png" width="100" height="100" alt="WhatsApp"></a>
+                <a href="https://www.tiktok.com/@psku_uthm?_t=8ru1jWlNVhg&_r=1"><img src="Image/TikTok.png" alt="TikTok"></a>
+                <a href="https://www.instagram.com/psku_uthm/"><img src="Image/Instagram.png" alt="Instagram"></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Directory:</h4>
+                <p>User Guide<br>Peraturan Pengguna</p>
+                <h4>Contact us:</h4>
+                <p>Tel: 07-4537449<br>Fax: 07-4536581<br>Facilities: 07-4537668</p>
+            </div>
+            <div class="footer-section">
+                <h4>Business Hours:</h4>
+                <p>Weekdays Sun-Wed:<br>8:30 AM to 12:30 PM, 2:30 PM to 4:30 PM<br><br>Thu:<br>8:30 AM to 12:30 PM, 2:30 PM to 3:30 PM<br><br>Weekend Fri & Sat: Closed</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            Copyright © stars 2024 Official Website for University Sports Centre. All Rights Reserved. This website is best viewed using Internet Explorer and Mozilla Firefox.
+        </div>
+    </footer>
+</body>
+</html>
